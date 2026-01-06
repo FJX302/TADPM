@@ -1,6 +1,6 @@
-# TADPM：Automatic Tooth Arrangement with Joint Features of Point and Mesh Representations via Diffusion Probabilistic Models
+# Automatic tooth alignment method based on dual-branch feature fusion
 
-This is the PyTorch implementation of our TADPM.
+This is the PyTorch implementation of our Method.
 
 ### Requirements
 
@@ -41,28 +41,28 @@ bash scripts/remesh.sh
 
 ### Pretrain
 
-- To pretrain MeshMAE:
+- To pretrain ETMAE:
 
 ```shell
-bash scripts/pretrain.sh
+bash scripts/pretrain1.sh
 ```
 
 You can also refer to https://github.com/liang3588/MeshMAE
 
 ### Train
 
-- To train the TADPM model:
+- To train the our method model:
 
 ```shell
-bash scripts/train.sh
+bash scripts/train_end.sh
 ```
 
-When training TADPM, you should set the path to pretrained MeshMAE model checkpoint.
+When training model, you should set the path to pretrained ETMAE model checkpoint.
 
 ### Test
 
-- To visualize TADPM's results, run:
+- To visualize method's results, run:
 
 ```
-bash scripts/get_result.sh
+bash scripts/get_result_end.sh
 ```
